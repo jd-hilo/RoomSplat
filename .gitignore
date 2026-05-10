@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Runtime scan data and generated reconstruction assets
+uploads/
+frames/
+generated/
+data/roomsplat.json
+
+# Old/local experiments and machine-specific tool downloads
+capture-app/
+tools/brush/
+
+# Local dev artifacts
+certs/
+target/
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# Xcode/user machine state
+*.xcuserstate
+xcuserdata/
+DerivedData/

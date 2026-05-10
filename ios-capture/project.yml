@@ -1,0 +1,26 @@
+name: RoomSplatCapture
+options:
+  bundleIdPrefix: com.roomsplat
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: N8SACG5845
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  RoomSplatCapture:
+    type: application
+    platform: iOS
+    sources:
+      - path: RoomSplatCapture
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.roomsplat.capture.swift
+        PRODUCT_NAME: RoomSplat Capture
+        INFOPLIST_FILE: RoomSplatCapture/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: false
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: false
+

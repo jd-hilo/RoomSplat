@@ -1,0 +1,24 @@
+{
+  "name": "@playcanvas/awesome-playcanvas",
+  "version": "1.0.0",
+  "author": "Support <support@playcanvas.com>",
+  "homepage": "https://playcanvas.com",
+  "description": "PlayCanvas Awesome List",
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "gltf",
+    "playcanvas",
+    "webgl",
+    "webgpu",
+    "webxr"
+  ],
+  "repository": "https://github.com/playcanvas/awesome-playcanvas",
+  "license": "CC0",
+  "devDependencies": {
+    "awesome-lint": "^2.2.3"
+  },
+  "scripts": {
+    "test": "awesome-lint"
+  }
+}
